@@ -109,3 +109,5 @@ driving-dashboard/
 ## Author
 
 Maksim Anisimov — Python automation, operational dashboards and backend systems.
+
+[Документация проекта · 10 разделов](docs/README.md)
