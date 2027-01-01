@@ -1,0 +1,29 @@
+{
+  "api": {
+    "files": {
+      "README_WIALON.txt": "6dafbe93c1e32125a7779d8f20129b05997f19c31b52b18d471f590369151681",
+      "docs/03-api/README.md": "889464058aa2a8f598dda4a96c1d3a1d7013ac9d5994e11e5a0ae5dc3ba3a5a6",
+      "wialon_client.py": "cf73fde40c697484507247a4334577961d5c0a8c76a1d952cf49e33e40834004"
+    },
+    "reason": "Исходная сверка по wialon_client.py. При проверке обмена сопоставьте запуск `report/exec_report`, получение статуса `report/get_report_status` и выгрузку `report/export_result`."
+  },
+  "guides": {
+    "files": {
+      "app.py": "a6825e6719e80f6b5ce33e79bdc92cab349c7b8f9d059acee5608a8010e28ace",
+      "dashboard_core.py": "1d1db83725525398edb380ea1b0c3bad859f79d83f9415c471b978fa7618a551",
+      "docs/06-user-guides/README.md": "7c3065274832e9ea64ea5b7bd815ef63932101e6a3482b3d7f198b6d0d951a30",
+      "localization.py": "17b03ff8d2944fa50ca4afc6c0cc6b050487577fd2f7e8fb321437b05155d326"
+    },
+    "reason": "Исходная сверка по app.py. Сначала задайте диапазон дат, затем выберите тип события в разделе динамики."
+  },
+  "ops": {
+    "files": {
+      "deploy/driving-dashboard-sync.service": "3249bf93ab597b753da46d5a1a1189e54522556b0bb239ff5556b2bd67f89625",
+      "deploy/driving-dashboard-sync.timer": "6307a578a43b4d1c46a05cb869e2c619ca5ff7533a56c270adccbb93b2ba465c",
+      "deploy/driving-dashboard.service": "6248b5341fb5c5fd8ffccffaa455c064a1c43849685ba4f95774ade180768a71",
+      "docs/04-operations/README.md": "40071d546690f22a849816e9da43e0100a43417a14d6a9193bd118665026de40",
+      "sync_wialon_once.py": "544fe61ec061f11cccab35811391daa0a100704b2039044b1d0e28704bb9f9fa"
+    },
+    "reason": "Исходная сверка по deploy/driving-dashboard-sync.timer. В файле таймера синхронизации задано ежедневное время `06:10:00`. Сверьте часовой пояс узла и активное расписание."
+  }
+}

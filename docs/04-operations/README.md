@@ -7,3 +7,7 @@
 ## Проверить по исходникам
 
 - [deploy/driving-dashboard-sync.service](../../deploy/driving-dashboard-sync.service)
+
+<!-- tsm:facts:start -->
+В файле таймера синхронизации задано ежедневное время `06:10:00`. Сверьте часовой пояс узла и активное расписание.
+<!-- tsm:facts:end -->
