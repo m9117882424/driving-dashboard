@@ -8,3 +8,7 @@
 
 - [wialon_client.py](../../wialon_client.py)
 - [README_WIALON.txt](../../README_WIALON.txt)
+
+<!-- tsm:facts:start -->
+При проверке обмена сопоставьте запуск `report/exec_report`, получение статуса `report/get_report_status` и выгрузку `report/export_result`.
+<!-- tsm:facts:end -->
